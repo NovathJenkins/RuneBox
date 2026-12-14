@@ -1,6 +1,6 @@
 # RuneBox
 
-Download **[RuneBox 1.37.7 for Windows x64](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.37.7/RuneBox-1.37.7-Windows-x64.zip)**.
+Download **[RuneBox 1.38.7 for Windows x64](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.38.7/RuneBox-1.38.7-Windows-x64.zip)**.
 
 1. Click the **Windows download** above. You do not need GitHub's **Code** button or the **Source code** ZIP.
 2. Right-click the downloaded ZIP and choose **Extract All**. Open the extracted **RuneBox** folder.
@@ -14,7 +14,7 @@ Close the game with **X** to save and stop the local server. **Log out** to retu
 
 Run **Update RuneBox.cmd** in your existing game folder. Older installations use **Update RuneForge.cmd** for the first update to RuneBox. The updater saves and closes the game, downloads changed files, verifies checksums and keeps your Creative and Ironman saves and plugin settings. Backups remain under `.offline/update-backups`. If a copy is interrupted, run the updater again before playing.
 
-If your installation has no updater, download **[the RuneBox updater](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.37.7/RuneBox-Updater.zip)** and extract it into your existing game folder, beside `Play Offline Game.cmd`. Run **Update RuneBox.cmd** from that folder to keep your progress.
+If your installation has no updater, download **[the RuneBox updater](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.38.7/RuneBox-Updater.zip)** and extract it into your existing game folder, beside `Play Offline Game.cmd`. Run **Update RuneBox.cmd** from that folder to keep your progress.
 
 Only the manually launched updater contacts GitHub. Gameplay remains network-blocked. Updates do not require a GitHub login, Python, Git, or another runtime download.
 
