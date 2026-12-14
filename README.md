@@ -1,6 +1,6 @@
 # RuneBox
 
-Download **[RuneBox 2.0.0 for Windows x64](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.0.0/RuneBox-2.0.0-Windows-x64.zip)**.
+Download **[RuneBox 2.0.1 for Windows x64](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.0.1/RuneBox-2.0.1-Windows-x64.zip)**.
 
 1. Click the **Windows download** above. You do not need GitHub's **Code** button or the **Source code** ZIP.
 2. Right-click the downloaded ZIP and choose **Extract All**. Open the extracted **RuneBox** folder.
@@ -10,11 +10,17 @@ First launch handles setup. Approve the Windows administrator prompt for the off
 
 Close the game with **X** to save and stop the local server. **Log out** to return to the character chooser. Keep the extracted folder to preserve your progress; do not play from inside the ZIP.
 
+## Sharing clips
+
+In Creative, turn on **Mod Menu → Practice → Record clips** before a fight. After a kill or death, choose **Share clip** to review the recording. RuneBox captures its window and game audio when available. It never requests the microphone.
+
+Use **Save MP4** for a local copy. To share, choose **Share on RuneForge**, review any visible chat and audio, then select **Create link** in the [RuneForge viewer](https://runeforge.tools/replay/). Only that last step uploads the video. Anyone with the link can watch for 30 days. You can delete it earlier from the original browser.
+
 ## Updating an existing installation
 
 Run **Update RuneBox.cmd** in your existing game folder. The updater saves and closes the game, downloads changed files, verifies checksums and keeps your Creative and Ironman saves and plugin settings. Backups remain under `.offline/update-backups`. If a copy is interrupted, run the updater again before playing.
 
-If your copy came from the old download page, has no updater, or reports `Unexpected patch download location`, download **[the RuneBox updater](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.0.0/RuneBox-Updater.zip)** and extract it into your existing game folder, beside `Play Offline Game.cmd`. Allow the updater files to be replaced, then run **Update RuneBox.cmd**. You only need to replace the old updater once.
+If your copy came from the old download page, has no updater, or reports `Unexpected patch download location`, download **[the RuneBox updater](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.0.1/RuneBox-Updater.zip)** and extract it into your existing game folder, beside `Play Offline Game.cmd`. Allow the updater files to be replaced, then run **Update RuneBox.cmd**. You only need to replace the old updater once.
 
 Only the manually launched updater contacts GitHub. Gameplay remains network-blocked. Updates do not require a GitHub login, Python, Git, or another runtime download.
 
