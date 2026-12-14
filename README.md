@@ -1,10 +1,10 @@
 # RuneBox
 
-Download **[RuneBox 1.38.7 for Windows x64](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v1.38.7/RuneBox-1.38.7-Windows-x64.zip)**.
+Download **[RuneBox 2.0.0 for Windows x64](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.0.0/RuneBox-2.0.0-Windows-x64.zip)**.
 
 1. Click the **Windows download** above. You do not need GitHub's **Code** button or the **Source code** ZIP.
 2. Right-click the downloaded ZIP and choose **Extract All**. Open the extracted **RuneBox** folder.
-3. Double-click **RuneBox.cmd** (Windows may show it as **RuneBox**), then choose **Creative** or **Ironman**.
+3. Double-click **Play RuneBox.exe** to start **Creative**. Select **Ironman** in the **Mod Menu** to switch characters.
 
 First launch handles setup. Approve the Windows administrator prompt for the offline network lock. A **RuneBox** desktop shortcut is added for next time. No account, Java installation, or command-line steps are needed.
 
@@ -12,13 +12,9 @@ Close the game with **X** to save and stop the local server. **Log out** to retu
 
 ## Updating an existing installation
 
-**For version 1.38.7 and earlier**, replace the updater once before your next update. This includes fresh installs of 1.38.7. The original updater checks the old repository name and may report `Unexpected patch download location`.
+Run **Update RuneBox.cmd** in your existing game folder. The updater saves and closes the game, downloads changed files, verifies checksums and keeps your Creative and Ironman saves and plugin settings. Backups remain under `.offline/update-backups`. If a copy is interrupted, run the updater again before playing.
 
-1. Download the **[updated RuneBox updater](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v1.38.7/RuneBox-Updater-Refresh.zip)**.
-2. Extract the ZIP into your existing RuneBox folder, beside `Play Offline Game.cmd`. Allow the updater files to be replaced.
-3. Run **Update RuneBox.cmd**. Use that same command for future updates.
-
-The updater saves and closes the game, downloads changed files, verifies checksums and keeps both characters and plugin settings. Backups remain under `.offline/update-backups`. If a copy is interrupted, run the updater again before playing.
+If your copy came from the old download page, has no updater, or reports `Unexpected patch download location`, download **[the RuneBox updater](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.0.0/RuneBox-Updater.zip)** and extract it into your existing game folder, beside `Play Offline Game.cmd`. Allow the updater files to be replaced, then run **Update RuneBox.cmd**. You only need to replace the old updater once.
 
 Only the manually launched updater contacts GitHub. Gameplay remains network-blocked. Updates do not require a GitHub login, Python, Git, or another runtime download.
 
