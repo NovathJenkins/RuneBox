@@ -1,6 +1,6 @@
 # RuneBox
 
-Download **[RuneBox 1.38.7 for Windows x64](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.38.7/RuneBox-1.38.7-Windows-x64.zip)**.
+Download **[RuneBox 1.38.7 for Windows x64](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v1.38.7/RuneBox-1.38.7-Windows-x64.zip)**.
 
 1. Click the **Windows download** above. You do not need GitHub's **Code** button or the **Source code** ZIP.
 2. Right-click the downloaded ZIP and choose **Extract All**. Open the extracted **RuneBox** folder.
@@ -12,9 +12,13 @@ Close the game with **X** to save and stop the local server. **Log out** to retu
 
 ## Updating an existing installation
 
-Run **Update RuneBox.cmd** in your existing game folder. Older installations use **Update RuneForge.cmd** for the first update to RuneBox. The updater saves and closes the game, downloads changed files, verifies checksums and keeps your Creative and Ironman saves and plugin settings. Backups remain under `.offline/update-backups`. If a copy is interrupted, run the updater again before playing.
+**For version 1.38.7 and earlier**, replace the updater once before your next update. This includes fresh installs of 1.38.7. The original updater checks the old repository name and may report `Unexpected patch download location`.
 
-If your installation has no updater, download **[the RuneBox updater](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.38.7/RuneBox-Updater.zip)** and extract it into your existing game folder, beside `Play Offline Game.cmd`. Run **Update RuneBox.cmd** from that folder to keep your progress.
+1. Download the **[updated RuneBox updater](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v1.38.7/RuneBox-Updater-Refresh.zip)**.
+2. Extract the ZIP into your existing RuneBox folder, beside `Play Offline Game.cmd`. Allow the updater files to be replaced.
+3. Run **Update RuneBox.cmd**. Use that same command for future updates.
+
+The updater saves and closes the game, downloads changed files, verifies checksums and keeps both characters and plugin settings. Backups remain under `.offline/update-backups`. If a copy is interrupted, run the updater again before playing.
 
 Only the manually launched updater contacts GitHub. Gameplay remains network-blocked. Updates do not require a GitHub login, Python, Git, or another runtime download.
 
