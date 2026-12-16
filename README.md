@@ -6,7 +6,7 @@ Run **RuneBox-Setup.exe**, choose an empty local folder and click **Install Rune
 
 If you already play RuneBox, use **Update RuneBox.cmd** in your existing folder to keep your saves and settings. [See update instructions](#updating-an-existing-installation).
 
-For a portable copy, download the **[RuneBox 2.3.2 Windows x64 ZIP](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.3.2/RuneBox-2.3.2-Windows-x64.zip)**. Right-click the ZIP, choose **Extract All**, open the extracted **RuneBox** folder and double-click **Play RuneBox.exe**.
+For a portable copy, download the **[RuneBox 2.3.4 Windows x64 ZIP](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.3.4/RuneBox-2.3.4-Windows-x64.zip)**. Right-click the ZIP, choose **Extract All**, open the extracted **RuneBox** folder and double-click **Play RuneBox.exe**.
 
 On first launch, approve the Windows administrator prompt for the offline network lock. RuneBox adds a desktop shortcut and starts in **Creative**. Select **Ironman** in the **Mod Menu** to switch characters.
 
@@ -24,7 +24,7 @@ The recorder captures the game window, including visible chat, and game audio wh
 
 Run **Update RuneBox.cmd** in your existing game folder. The updater saves and closes the game, downloads changed files, verifies checksums and keeps your Creative and Ironman saves and plugin settings. Backups remain under `.offline/update-backups`. If a copy is interrupted, run the updater again before playing.
 
-If your copy came from the old download page, has no updater, or reports `Unexpected patch download location`, download **[the RuneBox updater](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.3.2/RuneBox-Updater.zip)** and extract it into your existing game folder, beside `Play Offline Game.cmd`. Allow the updater files to be replaced, then run **Update RuneBox.cmd**. You only need to replace the old updater once.
+If your copy came from the old download page, has no updater, or reports `Unexpected patch download location`, download **[the RuneBox updater](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.3.4/RuneBox-Updater.zip)** and extract it into your existing game folder, beside `Play Offline Game.cmd`. Allow the updater files to be replaced, then run **Update RuneBox.cmd**. You only need to replace the old updater once.
 
 The installer and updater contact GitHub for downloads. Gameplay remains network-blocked. Updates do not require a GitHub login, Python, Git, or another runtime download.
 
@@ -32,6 +32,6 @@ Java, Node, game cache and dependencies are included. No RuneScape account is re
 
 Creative includes maxed skills, gear/catalogue controls, boss/raid/wave practice, phase checkpoints and optional testing aids. Ironman is a separate progression save. This is a community emulator. Content and mechanics can differ from the live game.
 
-The release ZIP includes corresponding application sources at its root and RSProx sources under `SOURCE/rsprox`, plus their licenses. [Installer source code](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.3.2/RuneBox-Setup-source.zip) is available separately. Retain the license notices. This project is not affiliated with Jagex or RuneLite.
+The release ZIP includes corresponding application sources at its root and RSProx sources under `SOURCE/rsprox`, plus their licenses. [Installer source code](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.3.4/RuneBox-Setup-source.zip) is available separately. Retain the license notices. This project is not affiliated with Jagex or RuneLite.
 
-[SHA-256 checksums](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.3.2/SHA256SUMS.txt) cover all downloads. The private development repository and personal saves/settings are not published here.
+[SHA-256 checksums](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.3.4/SHA256SUMS.txt) cover all downloads. The private development repository and personal saves/settings are not published here.
