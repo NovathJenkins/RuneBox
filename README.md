@@ -1,6 +1,24 @@
 # RuneBox
 
+Practice Old School RuneScape bosses, raid rooms and waves offline. Start with maxed skills in **Creative**, or build a character on a separate **Ironman** save.
+
 **[Download the RuneBox installer for Windows x64](https://github.com/NovathJenkins/RuneBox/releases/latest/download/RuneBox-Setup.exe)**
+
+[Installation](#installation) · [Update an existing copy](#updating-an-existing-installation) · [Sharing clips](#sharing-clips)
+
+## Features and showcase
+
+Jump straight to a boss phase, bring your own gear and try the same mechanic again. In Yama’s **Donofly** trainer, the lesson pauses to show you where to stand and when to click the boss.
+
+![Yama outlined in gold beside numbered movement tiles, with the Donofly lesson paused and Fight phases open](showcase/yama-tutorial.png)
+
+Pause the fight to step forward one tick at a time. Missed the timing? Rewind **10 ticks** in a supported phase and try that click again.
+
+![RuneBox toolbar while paused, showing Record, +1 tick, Rewind, Play, Home, Reset and Tutorial](showcase/toolbar.png)
+
+**[Full showcase →](SHOWCASE.md)** · [Bosses and waves](SHOWCASE.md#bosses-and-waves) · [Gear setups](SHOWCASE.md#gear-setups) · [Tutorials](SHOWCASE.md#guided-tutorials) · [Controls](SHOWCASE.md#practice-controls) · [Fight results](SHOWCASE.md#fight-results)
+
+## Installation
 
 Run **RuneBox-Setup.exe**, choose an empty local folder and click **Install RuneBox**. The installer downloads and verifies the full game (1.32 GB). Allow 4 GB of free space. This installer is unsigned, so Windows may show a warning. When setup finishes, click **Play RuneBox**. No GitHub account, separate Java installation or command-line steps are needed.
 
