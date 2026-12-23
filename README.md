@@ -22,9 +22,9 @@ Pause the fight to step forward one tick at a time. Missed the timing? Rewind **
 
 Run **RuneBox-Setup.exe**, choose an empty local folder and click **Install RuneBox**. The installer downloads and verifies the full game (1.32 GB). Allow 4 GB of free space. This installer is unsigned, so Windows may show a warning. When setup finishes, click **Play RuneBox**. No GitHub account, separate Java installation or command-line steps are needed.
 
-If you already play RuneBox, use **Update RuneBox.cmd** in your existing folder to keep your saves and settings. [See update instructions](#updating-an-existing-installation).
+If you already play RuneBox, use **Mod Menu → Check for updates** in Creative or run **Update RuneBox.cmd** in your existing folder. [See update instructions](#updating-an-existing-installation).
 
-For a portable copy, download the **[RuneBox 2.5.9 Windows x64 ZIP](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.5.9/RuneBox-2.5.9-Windows-x64.zip)**. Right-click the ZIP, choose **Extract All**, open the extracted **RuneBox** folder and double-click **Play RuneBox.exe**.
+For a portable copy, download the **[RuneBox 2.6.9 Windows x64 ZIP](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.6.9/RuneBox-2.6.9-Windows-x64.zip)**. Right-click the ZIP, choose **Extract All**, open the extracted **RuneBox** folder and double-click **Play RuneBox.exe**.
 
 On first launch, approve the Windows administrator prompt for the offline network lock. RuneBox adds a desktop shortcut and starts in **Creative**. Select **Ironman** in the **Mod Menu** to switch characters.
 
@@ -40,16 +40,18 @@ The recorder captures the game window, including visible chat, and game audio wh
 
 ## Updating an existing installation
 
-Run **Update RuneBox.cmd** in your existing game folder. The updater saves and closes the game, downloads changed files, verifies checksums and keeps your Creative and Ironman saves and plugin settings. Backups remain under `.offline/update-backups`. If a copy is interrupted, run the updater again before playing.
+In Creative, open **Mod Menu → Check for updates**. If you already see **Update available**, click it to review the version. **Save and update** ends your current fight and discards any unshared clip. RuneBox saves, closes, verifies the update, installs it and reopens Creative. Choose **Cancel** to keep playing.
 
-If your copy came from the old download page, has no updater, or reports `Unexpected patch download location`, download **[the RuneBox updater](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.5.9/RuneBox-Updater.zip)** and extract it into your existing game folder, beside `Play Offline Game.cmd`. Allow the updater files to be replaced, then run **Update RuneBox.cmd**. You only need to replace the old updater once.
+On earlier versions, or to retry an interrupted installation, run **Update RuneBox.cmd** in your existing game folder before playing. Both methods keep your Creative and Ironman saves and plugin settings. Backups remain under `.offline/update-backups`.
 
-The installer and updater contact GitHub for downloads. Gameplay remains network-blocked. Updates do not require a GitHub login, Python, Git, or another runtime download.
+If your copy came from the old download page, has no updater, or reports `Unexpected patch download location`, download **[the RuneBox updater](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.6.9/RuneBox-Updater.zip)** and extract it into your existing game folder, beside `Play Offline Game.cmd`. Allow the updater files to be replaced, then run **Update RuneBox.cmd**. You only need to replace the old updater once.
+
+The launcher checks GitHub once per Creative session and shows a chat message if a newer version is available. The installer and updater contact GitHub for downloads. Gameplay remains network-blocked. Updates do not require a GitHub login, Python, Git, or another runtime download.
 
 Java, Node, game cache and dependencies are included. No RuneScape account is required. Gameplay uses localhost only. The dedicated runtimes are blocked from external networks. Both modes start with fresh local saves and plugin settings. Your regular RuneLite is separate.
 
 Creative includes maxed skills, gear/catalogue controls, boss/raid/wave practice, phase checkpoints and optional testing aids. Ironman is a separate progression save. This is a community emulator. Content and mechanics can differ from the live game.
 
-The release ZIP includes corresponding application sources at its root and RSProx sources under `SOURCE/rsprox`, plus their licenses. [Installer source code](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.5.9/RuneBox-Setup-source.zip) is available separately. Retain the license notices. This project is not affiliated with Jagex or RuneLite.
+The release ZIP includes corresponding application sources at its root and RSProx sources under `SOURCE/rsprox`, plus their licenses. [Installer source code](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.6.9/RuneBox-Setup-source.zip) is available separately. Retain the license notices. This project is not affiliated with Jagex or RuneLite.
 
-[SHA-256 checksums](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.5.9/SHA256SUMS.txt) cover all downloads. The private development repository and personal saves/settings are not published here.
+[SHA-256 checksums](https://github.com/NovathJenkins/RuneBox/releases/download/runeforge-v2.6.9/SHA256SUMS.txt) cover all downloads. The private development repository and personal saves/settings are not published here.
